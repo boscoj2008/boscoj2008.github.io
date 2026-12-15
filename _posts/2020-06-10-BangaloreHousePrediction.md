@@ -1,4 +1,21 @@
-<img src="/images/bangalore_prediction/home.jpeg" alt="Housing in Bangalore" width="70%">
+---
+layout: tutorial-editorial
+permalink: /BangaloreHousePrediction/
+editorial_title: Predicting house prices in Bangalore
+editorial_topic: Regression
+editorial_dek: Explore Bangalore’s housing data and what the available features can
+  tell us about price.
+editorial_minutes: 22
+editorial_image_alt: ''
+editorial_math: true
+editorial_next_url: /LinearRegression/
+editorial_next_title: Ordinary least squares with Statsmodels
+title: Predicting house prices in Bangalore
+date: '2020-06-10'
+tags:
+- Regression
+---
+<figure class="housing-hero"><img src="/images/bangalore_prediction/housing-model.svg" alt="A Bangalore housing example connects location, floor area, bedrooms and bathrooms to a linear regression price estimate." width="800" height="390"><figcaption>The tutorial’s example: a 1,000-square-foot home in Indira Nagar with two bedrooms and two bathrooms.</figcaption></figure>
 
 
 # Housing situation in Bangalore, India.
