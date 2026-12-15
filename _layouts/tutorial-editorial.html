@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbf9f6">
+<title>{{ page.editorial_title | escape }} | John Bosco Mugeni</title>
+<style>
+:root{color-scheme:light;--paper:#fbf9f6;--ink:#231f1d;--muted:#5c514c;--rule:#ded4cb;--accent:#784334;--soft:#f4eee8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:.19em}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible,.table-scroll:focus-visible,pre:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.top,.foot{width:min(1100px,calc(100% - 2.5rem));margin:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule);font-size:.88rem}
+.top a,.foot a{display:inline-block;padding:.35rem 0}.wordmark{color:var(--ink);text-decoration:none;font-weight:650}
+main{width:min(1100px,calc(100% - 2.5rem));margin:auto}.intro{padding:clamp(2rem,6vw,5rem) 0 2rem;border-bottom:1px solid var(--rule)}
+.kicker{margin:0 0 .7rem;color:var(--accent);font-size:.74rem;letter-spacing:.15em;font-weight:750;text-transform:uppercase}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.13;letter-spacing:-.025em}h1{max-width:18ch;font-size:clamp(2.45rem,7vw,5.25rem);margin:0 0 .95rem;font-weight:500;text-wrap:balance}
+.dek{color:var(--muted);max-width:60ch;font-size:clamp(1.05rem,2.4vw,1.33rem);margin:.5rem 0 1.4rem}
+.meta{color:var(--muted);font-size:.84rem;display:flex;gap:.35rem 1rem;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:minmax(0,46rem) minmax(10rem,1fr);gap:clamp(2rem,6vw,5rem);padding:2rem 0 3.5rem}
+.rail{grid-column:2;grid-row:1;align-self:start;position:sticky;top:1.5rem;border-top:1px solid var(--rule);padding:.7rem 0;font-size:.87rem;min-width:0}
+.rail summary{font-weight:650;cursor:pointer}.rail ol{max-height:58vh;overflow:auto;padding:0 0 0 1.25rem}.rail li{padding:.2rem 0;overflow-wrap:anywhere}.rail li.sub{margin-left:1rem}.prose{grid-column:1;grid-row:1;min-width:0;overflow-wrap:anywhere}
+.prose h2{font-size:2rem}.prose h3{font-size:1.5rem}.prose :is(h2,h3,h4){margin:2.1rem 0 .65rem;scroll-margin-top:1rem}
+.prose p{margin:.6rem 0 1.1rem}.prose li{margin:.2rem 0}.prose img{display:block;max-width:100%;height:auto;object-fit:contain;margin:1rem auto}
+.prose figure{margin:1.4rem 0}figcaption{color:var(--muted);font-size:.88rem}
+.prose .tutorial-hero,.prose .housing-hero{margin:.2rem 0 1.8rem}.tutorial-hero img,.housing-hero img{width:100%;height:auto;border-radius:9px;margin:0 auto .55rem}.housing-hero figcaption{margin:.3rem 0 0}
+.lead-figure{background:#fff;border:1px solid var(--rule);padding:.75rem;border-radius:8px}.lead-figure:not(.tutorial-hero) img{margin:auto;max-height:11rem;width:auto}.lead-figure.tutorial-hero{border:0;padding:0;background:transparent}
+pre,.table-scroll,mjx-container[display=true]{overflow-x:auto;max-width:100%}
+.prose .code-panel{margin:1.4rem 0;border:1px solid #d8cbbf;border-radius:9px;overflow:hidden;background:#f7f1eb}
+.code-panel figcaption{display:block;padding:.4rem .8rem;background:#efe6db;border-bottom:1px solid #d8cbbf;color:#59483e;font:650 .78rem/1.45 system-ui,sans-serif}
+pre{margin:0;background:#f7f1eb;color:#242323;padding:.86rem 1rem;font: .875rem/1.58 ui-monospace,SFMono-Regular,Consolas,monospace;tab-size:4;white-space:pre;overflow-wrap:normal;text-align:left}
+.code-panel.is-output pre{background:#fbf8f4;color:#423931}.code-panel pre:focus-visible{outline-offset:-4px}
+pre code{display:block;min-width:max-content;font:inherit;padding:0;background:transparent;white-space:inherit}
+code{background:var(--soft);border-radius:3px;padding:.1em .25em;font-size:.9em}
+pre :is(.c,.c1,.cm,.co,.ch,.do){color:#6a5145}
+pre :is(.k,.kn,.kd,.kr,.kc,.kw,.cf,.im,.bu,.bp){color:#694191;font-weight:600}
+pre :is(.s,.s1,.st,.s2,.sa,.sb,.se,.sc,.si,.sr,.ss){color:#2d603e}
+pre :is(.m,.mi,.mf,.mn,.il,.mh,.dv,.fl,.bn){color:#944326}
+pre :is(.nf,.nc,.fn,.fu,.dt,.nb){color:#214e77}
+.code-scroll-note,.table-scroll-note{font-size:.77rem;color:var(--muted)}
+.code-scroll-note{padding:.25rem .8rem;background:#f7f1eb;border-top:1px solid #ded4cb}
+.table-scroll-note:not([hidden]){display:block;margin:.9rem 0 -.8rem}
+.table-scroll{margin:1rem 0 1.25rem;border:1px solid var(--rule);border-radius:7px;background:#fffdfa}
+.table-scroll:focus-visible{outline-offset:2px}
+table{width:max-content;min-width:100%;border-collapse:collapse;font-size:.87rem;font-variant-numeric:tabular-nums}
+caption{text-align:left;padding:.65rem .75rem;color:var(--muted);font-weight:700}
+td,th{padding:.46rem .65rem;border-bottom:1px solid var(--rule);text-align:left;overflow-wrap:normal;word-break:normal}
+th{background:var(--soft);vertical-align:bottom}td{white-space:nowrap}
+thead th{white-space:normal;min-width:8ch;max-width:21ch}
+table.dataframe td,table.simpletable th{white-space:nowrap}
+table.dataframe th:first-child{min-width:3ch}
+tr:last-child td,tr:last-child th{border-bottom:0}
+.gist-source{display:inline-block;padding:.4rem .7rem;border:1px solid var(--rule);border-radius:6px;background:var(--soft);font-size:.86rem}
+.prose .gist .gist-file{border:1px solid var(--rule);border-radius:9px;margin:1.4rem 0;overflow:hidden}
+.prose .gist .gist-data{overflow-x:auto;max-width:100%}
+.prose .gist .blob-wrapper{overflow-x:auto}
+.prose .gist table{min-width:100%}
+.prose .gist td,.prose .gist th{border:0}
+.prose .gist .blob-code-inner{white-space:pre;font: .875rem/1.58 ui-monospace,SFMono-Regular,Consolas,monospace}
+blockquote{border-left:3px solid var(--rule);margin:1rem 0;padding:.1rem 1rem;color:var(--muted)}
+.next{padding:1.5rem 0 0;margin-top:2.5rem;border-top:1px solid var(--rule)}.next h2{margin:.2rem 0 .4rem}.next a{font-weight:650}
+.foot{border-top:1px solid var(--rule);border-bottom:none;color:var(--muted)}.skip{position:absolute;top:.3rem;left:.4rem;transform:translateY(-180%);background:var(--paper);padding:.5rem}.skip:focus{transform:none}
+@media(max-width:730px){.grid{display:block;padding-top:1.2rem}.rail{position:static;margin:0 0 1.5rem}.rail ol{max-height:16rem}.intro{padding-bottom:1.4rem}.prose h2{font-size:1.65rem}}
+</style>
+{% if page.editorial_math %}
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+{% endif %}
+</head>
+<body>
+<a href="#reading" class="skip">Skip to tutorial</a>
+<nav class="top" aria-label="Site"><a class="wordmark" href="https://bosco-research.boscoj2008.workers.dev/">John Bosco Mugeni</a><a href="{{ '/machine-learning/' | relative_url }}">← All tutorials</a></nav>
+<main id="reading" tabindex="-1">
+<header class="intro"><p class="kicker">Tutorial / {{ page.editorial_topic | escape }}</p>
+<h1>{{ page.editorial_title | escape }}</h1><p class="dek">{{ page.editorial_dek | escape }}</p>
+<div class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %e, %Y' }}</time><span>·</span><span>{{ page.editorial_minutes }} min read</span></div></header>
+<div class="grid">
+<aside class="rail" hidden><details open><summary>On this page</summary><ol></ol></details></aside>
+<article class="prose">
+{% assign lead_image = page.editorial_artwork | default: page.header.image %}
+{% assign lead_class = page.editorial_artwork | default: "" %}
+{% if lead_image %}<figure class="lead-figure{% unless lead_class == empty %} tutorial-hero{% endunless %}"><img src="{{ lead_image | relative_url }}" alt="{{ page.editorial_image_alt | escape }}"></figure>{% endif %}
+<div class="body-copy">{{ content | replace: '<h1 ', '<h2 ' | replace: '<h1>', '<h2>' | replace: '</h1>', '</h2>' }}</div>
+<section class="next" aria-label="Related tutorial"><p class="kicker">Read next</p><h2><a href="{{ page.editorial_next_url | relative_url }}">{{ page.editorial_next_title | escape }} →</a></h2><a href="{{ '/machine-learning/' | relative_url }}">Back to the tutorial archive</a></section>
+</article></div>
+</main>
+<footer class="foot"><span>John Bosco Mugeni</span><a href="#reading">Back to top ↑</a></footer>
+<script>
+const body=document.querySelector('.body-copy'),rail=document.querySelector('.rail'),list=rail.querySelector('ol');
+const headings=body.querySelectorAll('h2[id],h3[id],h4[id]');
+const firstLevel=Math.min(...Array.from(headings,h=>Number(h.tagName[1])));
+for(const h of headings){if(Number(h.tagName[1])>firstLevel+1)continue;const li=document.createElement('li'),a=document.createElement('a');if(Number(h.tagName[1])>firstLevel)li.className='sub';a.href='#'+encodeURIComponent(h.id);a.textContent=h.textContent.trim();li.append(a);list.append(li);}
+if(list.children.length){rail.hidden=false;if(matchMedia('(max-width:730px)').matches)rail.querySelector('details').open=false;}
+const watch=[];
+for(const t of body.querySelectorAll('table')){
+  if(t.closest('.gist'))continue;
+  const w=document.createElement('div'),hint=document.createElement('small');
+  w.className='table-scroll';w.setAttribute('role','region');
+  w.setAttribute('aria-label',t.caption?.textContent.trim()||'Tutorial data table');
+  hint.className='table-scroll-note';hint.hidden=true;hint.textContent='Scroll sideways for more columns →';
+  t.before(hint,w);w.append(t);watch.push([w,hint]);
+}
+const languageNames={python:'Python',py:'Python',r:'R',sql:'SQL',bash:'Shell',sh:'Shell',shell:'Shell',javascript:'JavaScript',js:'JavaScript',text:'Text',plaintext:'Output'};
+for(const pre of body.querySelectorAll('pre')){
+  if(pre.closest('.gist'))continue;
+  const wrap=document.createElement('figure'),label=document.createElement('figcaption'),hint=document.createElement('div');
+  const code=pre.querySelector('code'),block=pre.closest('.highlighter-rouge,div.sourceCode,div.highlight')||pre;
+  const classes=[...block.classList,...pre.classList,...(code?.classList||[])];
+  const key=classes.map(c=>c.replace(/^language-/,'')).find(c=>Object.hasOwn(languageNames,c));
+  const title=languageNames[key]||'Output';
+  wrap.className='code-panel'+(title==='Output'?' is-output':'');
+  label.textContent=title;pre.setAttribute('aria-label',title+' block');
+  hint.className='code-scroll-note';hint.hidden=true;hint.textContent='Scroll sideways for the rest of the line →';
+  block.before(wrap);wrap.append(label,pre,hint);
+  if(block!==pre&&!block.textContent.trim())block.remove();
+  watch.push([pre,hint]);
+}
+const updateScroll=()=>{for(const [el,hint] of watch){
+  const needs=el.scrollWidth>el.clientWidth+2;
+  hint.hidden=!needs;
+  if(needs)el.tabIndex=0;else el.removeAttribute('tabindex');
+}};
+updateScroll();addEventListener('resize',updateScroll,{passive:true});
+if(document.fonts?.ready)document.fonts.ready.then(updateScroll);
+for(const m of body.querySelectorAll('script[type^="math/tex"]')){const display=m.type.includes('mode=display');m.replaceWith(document.createTextNode((display?'\\[':'\\(')+m.textContent+(display?'\\]':'\\)')));}
+</script>
+</body>
+</html>
