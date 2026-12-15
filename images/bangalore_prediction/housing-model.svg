@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-labelledby="title desc">
+<title id="title">From a Bangalore home listing to a price estimate</title>
+<desc id="desc">A stylized row of apartment buildings. The tutorial’s example uses Indira Nagar, 1,000 square feet, two bedrooms and two bathrooms as inputs to a linear regression model.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#bb9a89" stroke-opacity=".20"/></pattern>
+  <clipPath id="frame"><rect width="800" height="390" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="800" height="390" fill="#f3e9de"/>
+  <rect width="800" height="390" fill="url(#grid)"/>
+  <path d="M0 331H800v59H0Z" fill="#e9d9ca"/>
+  <circle cx="198" cy="147" r="95" fill="#e6c7ae"/>
+  <path d="M41 307H362M58 320H345" fill="none" stroke="#9b7763" stroke-width="1.5"/>
+  <g stroke="#68443a" stroke-linejoin="round" stroke-width="2">
+    <path d="M64 307V208h80v99" fill="#c58f76"/>
+    <path d="M73 208v-15h60v15" fill="#d9ad96"/>
+    <path d="M120 307V149l70-36 68 36v158" fill="#f6eee4"/>
+    <path d="M120 149h138M203 307V149l-13-36" fill="none"/>
+    <path d="M258 307V183h75v124" fill="#a86f58"/>
+    <path d="M270 183v-15h49v15" fill="#ca997d"/>
+    <path d="M157 306v-31h28v31" fill="#c58f76"/>
+  </g>
+  <g fill="#68443a">
+    <path d="M83 222h12v15H83zm22 0h12v15h-12zm-22 28h12v15H83zm22 0h12v15h-12zM147 167h17v20h-17zm29 0h17v20h-17zm-29 33h17v20h-17zm29 0h17v20h-17zm-29 33h17v20h-17zm29 0h17v20h-17zM217 167h19v20h-19zm0 33h19v20h-19zm0 33h19v20h-19z"/>
+  </g>
+  <g fill="#f1d5be"><path d="M274 199h13v16h-13zm27 0h13v16h-13zm-27 30h13v16h-13zm27 0h13v16h-13zm-27 30h13v16h-13zm27 0h13v16h-13z"/></g>
+  <path d="M55 307v-31m0 6c-23 0-18-31 0-34 18 3 23 34 0 34zm289 25v-33m0 5c-24 0-18-31 0-34 18 3 24 34 0 34z" fill="#8e9381" stroke="#536453" stroke-width="2"/>
+  <text x="57" y="58" fill="#784334" font-family="system-ui,sans-serif" font-size="16" font-weight="700" letter-spacing="2.2">BANGALORE HOUSING</text>
+  <text x="57" y="83" fill="#5c514c" font-family="system-ui,sans-serif" font-size="16">A worked example from the tutorial</text>
+  <rect x="383" y="48" width="362" height="284" rx="13" fill="#fffbf6" stroke="#d0b4a4"/>
+  <g font-family="system-ui,sans-serif" fill="#2b2220">
+    <text x="405" y="83" font-size="14" fill="#784334" font-weight="700" letter-spacing="1.45">PROPERTY INPUTS</text>
+    <text x="405" y="122" font-size="25" font-weight="650">Indira Nagar</text>
+    <path d="M405 141h318" stroke="#d8c1b2"/>
+    <text x="405" y="176" font-size="20" font-weight="650">1,000</text>
+    <text x="405" y="200" font-size="14" fill="#5c514c">square feet</text>
+    <text x="523" y="176" font-size="20" font-weight="650">2</text>
+    <text x="523" y="200" font-size="14" fill="#5c514c">bedrooms</text>
+    <text x="632" y="176" font-size="20" font-weight="650">2</text>
+    <text x="632" y="200" font-size="14" fill="#5c514c">bathrooms</text>
+    <rect x="405" y="235" width="318" height="75" rx="8" fill="#784334"/>
+    <text x="424" y="263" font-size="13" fill="#fff1e4" font-weight="700" letter-spacing="1.2">LINEAR REGRESSION</text>
+    <text x="424" y="290" font-size="22" fill="#fffaf5" font-weight="650">Estimated price</text>
+    <path d="M682 280h20m-8-8 8 8-8 8" fill="none" stroke="#fffaf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</g>
+</svg>
