@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-labelledby="t d">
+<title id="t">Building a predictive model with ordinary least squares</title>
+<desc id="d">An illustrative scatter plot shows diabetes rate on the horizontal axis and years of potential life lost on the vertical axis. Ordinary least squares fits a line by minimizing the sum of squared vertical residuals. The points are schematic, not county data.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#bb9a89" stroke-opacity=".20"/></pattern><clipPath id="f"><rect width="800" height="390" rx="18"/></clipPath></defs>
+<g clip-path="url(#f)" font-family="system-ui,sans-serif">
+<rect width="800" height="390" fill="#f3e9de"/><rect width="800" height="390" fill="url(#grid)"/>
+<path d="M0 344h800v46H0z" fill="#e9d9ca"/>
+<text x="50" y="51" fill="#784334" font-size="16" font-weight="700" letter-spacing="2.2">COUNTY HEALTH DATA</text>
+<text x="50" y="77" fill="#5c514c" font-size="16">From observations to a fitted line</text>
+<rect x="49" y="98" width="467" height="238" rx="12" fill="#fffbf6" stroke="#d0b4a4"/>
+<g stroke="#e6d8ca"><path d="M116 158h367m-367 39h367m-367 39h367m-367 39h367M183 119v156m72-156v156m72-156v156m72-156v156m72-156v156"/></g>
+<path d="M116 121v154h367" fill="none" stroke="#66524a" stroke-width="1.5"/>
+<text x="299" y="310" text-anchor="middle" fill="#5c514c" font-size="15">Diabetes rate</text>
+<text transform="translate(84 198) rotate(-90)" text-anchor="middle" fill="#5c514c" font-size="15">YPLL rate</text>
+<path d="M133 255L465 131" fill="none" stroke="#784334" stroke-width="3.2" stroke-linecap="round"/>
+<g fill="#8e9381" stroke="#fffbf6" stroke-width="2.2">
+<circle cx="144" cy="259" r="6"/><circle cx="162" cy="226" r="6"/><circle cx="190" cy="242" r="6"/><circle cx="215" cy="218" r="6"/><circle cx="241" cy="235" r="6"/><circle cx="250" cy="200" r="6"/><circle cx="279" cy="195" r="6"/><circle cx="301" cy="211" r="6"/><circle cx="332" cy="147" r="6"/><circle cx="353" cy="185" r="6"/><circle cx="376" cy="166" r="6"/><circle cx="400" cy="174" r="6"/><circle cx="425" cy="132" r="6"/><circle cx="449" cy="143" r="6"/>
+</g>
+<path d="M332 154v26" stroke="#784334" stroke-width="2.3" stroke-dasharray="3 3"/>
+<path d="M332 180h25" stroke="#784334" stroke-width="1.4"/>
+<text x="360" y="202" fill="#784334" font-size="13" font-weight="650">Residual</text>
+<rect x="539" y="98" width="211" height="238" rx="12" fill="#784334"/>
+<text x="557" y="135" fill="#ffe7d5" font-size="11" font-weight="700" letter-spacing=".8">ORDINARY LEAST SQUARES</text>
+<text x="557" y="173" fill="#fffaf5" font-size="24" font-weight="650">Fit a line</text>
+<path d="M557 189h175" stroke="#d5a58d"/>
+<text x="557" y="216" fill="#fff3e8" font-size="15">A residual is the gap</text>
+<text x="557" y="239" fill="#fff3e8" font-size="15">between an observed</text>
+<text x="557" y="262" fill="#fff3e8" font-size="15">value and its prediction.</text>
+<text x="557" y="297" fill="#fffaf5" font-size="15" font-weight="650">Minimize the sum of</text>
+<text x="557" y="318" fill="#fffaf5" font-size="15" font-weight="650">squared residuals.</text>
+<text x="50" y="371" fill="#5c514c" font-size="14">Illustrative points, not county observations.</text>
+</g>
+</svg>

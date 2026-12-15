@@ -5,6 +5,18 @@ tags: [Regression]
 header:
   image: "/images/linear_reg/regression.jpg"
 excerpt: "Machine Learning, polynomial regression, statistical data analytics"
+layout: tutorial-editorial
+permalink: /LinearRegression/
+editorial_title: Ordinary least squares with Statsmodels
+editorial_topic: Regression
+editorial_dek: Fit and interpret a regression model using county health data.
+editorial_minutes: 15
+editorial_image_alt: Illustrative scatter plot showing a least-squares fit of YPLL
+  rate against diabetes rate, with a residual marked.
+editorial_math: true
+editorial_next_url: /BangaloreHousePrediction/
+editorial_next_title: Predicting house prices in Bangalore
+editorial_artwork: /images/linear_reg/regression-model.svg
 ---
 
 # Regression: Building a predictive model

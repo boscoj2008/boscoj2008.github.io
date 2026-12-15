@@ -5,6 +5,17 @@ tags: [Deep Learning]
 header:
   image: "/images/pytorch_custom_model/images.jpg"
 excerpt: "computer vision, image classification, object oriented programming, Fashion MNIST"
+layout: tutorial-editorial
+permalink: /customCNN/
+editorial_title: Build a custom CNN in PyTorch
+editorial_topic: Computer vision
+editorial_dek: Define a convolutional network, train it on Fashion-MNIST, and inspect
+  its predictions.
+editorial_minutes: 6
+editorial_image_alt: Fashion-MNIST clothing examples
+editorial_math: false
+editorial_next_url: /LeNet-5/
+editorial_next_title: Fashion-MNIST with LeNet-5
 ---
 
 Hi, in today's post we are going to look at image classification using a simple PyTorch architecture. We're going to use the Fashion-MNIST data, which is a famous benchmarking dataset. Below is a brief summary of the Fashion-MNIST.
